@@ -1,0 +1,74 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>CLick the button to start</h2>
+    <button onclick="showDialog()">Click me</button>
+    <script>
+        function showDialog(){
+let name = prompt("Enter your name:");
+let isSure = confirm("Is your name " + name + "?");
+
+if (isSure) {
+    alert("Welcome, " + name + "!");
+} else {
+    alert("Please try again.");
+}
+        }
+    </script>
+</body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="testWindow()">Click me</button>
+    <script>
+        function testWindow(){
+            alert("Welcome!");
+            let name=prompt("Enter your name:");
+            if(name!=null){
+                let confirmMsg=confirm("Is your name"+name+"?");
+
+                if(confirmMsg){
+                    let newWin=window.open("https://google.com","_blank");
+                    setTimeout(()=>{
+                        newWin.close();
+                    },3000);
+                }
+            }
+        }
+    </script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="getInfo()">Get Browser Info</button>
+    <script>
+        function getInfo(){
+            alert("Browser:"+navigator.appName+
+                "\nVersion: "+navigator.appVersion+
+                "\nPlatform:"+navigator.platform+
+                "\nLanguage:"+navigator.language+
+                "\nOnline:"+navigator.onLine
+            );
+        }
+    </script>
+</body>
+</html>

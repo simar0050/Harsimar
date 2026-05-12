@@ -1,0 +1,202 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let num=12;
+
+        if(num%2==0){
+            console.log("Even Number")
+        }
+        else{
+            console.log("Odd Number")
+        }
+    </script>
+    
+</body>
+</html> -->
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>
+        Basic Example to Describe Javascript
+    </title>
+</head>
+<body>
+    <script>
+        console.log("Have a nice day");
+    </script>
+    
+</body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Attempts</title>
+</head>
+<body>
+    <h2>3 Attempts Allowed</h2>
+    <input type="password" id="pwd">
+    <button onclick="check()">Submit</button>
+    <p id="msg"></p>
+    <script>
+        let attempts = 0;
+        function check(){
+            attempts ++;
+            if (document.getElementById("pwd").value === "admin"){
+                document.getElementById("msg").innerHTML = "Access Granted";
+            }
+            else if(attempts<3){
+                document.getElementById("msg").innerHTML = "Wrong password.Attempts left: "+(3 - attempts);
+            } else {
+                document.getElementById("msg").innerHTML="Account Locked";
+            }
+        }
+    </script>
+</body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Functions</title>
+</head>
+<body>
+    <h3>Open Console to see Output</h3>
+
+    <script>
+        let x=10;
+
+        function showA(){
+            let a = 5;
+            console.log("Function Declaration: a=",a);
+        };
+
+        const showB = function(){
+            let b=15;
+            console.log("Function Expression:b=",b);
+        };
+
+        const showC = () => {
+            let c = 25;
+            console.log("Arror Function: c",c);
+        };
+
+        showA();
+        showB();
+        showC();
+    </script>
+</body>
+</html> -->
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const person = {
+            name: "Harsimar",
+            greet: function(){
+                document.write("Hello, my name is "+this.name);
+            }};
+            person.greet();
+        </script>
+</body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Call by Referemce Example</h2>
+    <p id="output"></p>
+    <script>
+        function updateSalary(emp){
+            emp.Salary=emp.Salary+5000;
+        }
+        let employee={
+            name:"Harsimar",
+            salary:1000000
+        };
+        document.getElementById("output").innerHTML =
+            "Before function call = Salary: " + employee.salary;
+
+        updateSalary(employee);
+
+        document.getElementById("output").innerHTML +=
+            "<br>After function call = Salary: " + employee.salary;
+    </script>
+</body>
+</html> -->
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Recursive Function Example</h3>
+    <button onclick="calculate()">Find factorial</button>
+    <p id="result"></p>
+    <script>
+        function factorial(n){
+            if(n===1){
+                return 1;
+            }
+            return n*factorial(n-1);
+        }
+        function calculate(){
+            let num = 5;
+            document.getElementById("result").innerHTML="Factorial of" + num + "is" + factorial(num);
+        }
+    </script>
+</body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Guess the Number(1-10)</h2>
+    <input type="number" id="guess" placeholder="Enter number">
+    <button id="btn">Check</button>
+    <p id="result"></p>
+    <script>
+        const randomNumber=Math.floor(Math.random()*10)+1;
+        const checkGuess=()=>{
+            const userGuess = Number(document.getElementById("guess").value)
+            const result=document.getElementById("result");
+            if(userGuess===randomNumber){
+                result.innerHTML="🥳 Correct! You won!";
+            }
+            else{
+                result.innerHTML="❌ Wrong! Try Again.";
+            }
+        };
+        document.getElementById("btn").addEventListener("click",checkGuess);
+    </script>
+</body>
+</html> -->

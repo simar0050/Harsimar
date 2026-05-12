@@ -1,0 +1,122 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>Motivational Quote Slider</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: linear-gradient(45deg,#667eea,#764ba2);
+            color: white;
+        }
+        .card{
+            background: white;
+            color: black;
+            width: 400px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+            font-size: 18px;
+            transition: 0.5s;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Motivational Quote Slider</h2>
+
+<button onclick="filterQuotes('All')">All</button>
+<button onclick="filterQuotes('Success')">Success</button>
+<button onclick="filterQuotes('Study')">Study</button>
+
+<div id="output"></div>
+
+<script>
+
+const quotes=[
+    {text:"Success is not final, failure is not fatal.",category:"Success"},
+    {text:"Study hard, dream big.",category:"Study"},
+    {text:"Push yourself because no one else will.",category:"Success"},
+    {text:"Education is the key to success.",category:"Study"},
+    {text:"Believe in yourself.",category:"Success"}
+];
+
+let filteredQuotes = quotes;
+let index = 0;
+
+function filterQuotes(type){
+
+    if(type==="All"){
+        filteredQuotes = quotes;
+    }
+    else{
+        filteredQuotes = quotes.filter(q => q.category === type);
+    }
+
+    index = 0;
+    showQuotes();
+}
+
+function showQuotes(){
+
+    const quoteCards = filteredQuotes.map(q =>
+        `<div class="card">
+            <p>${q.text}</p>
+            <small>${q.category}</small>
+        </div>`
+    );
+
+    function displayNext(){
+
+        if(index < quoteCards.length){
+
+            document.getElementById("output").innerHTML = quoteCards[index];
+
+            index++;
+
+            setTimeout(displayNext,2000);
+        }
+        else{
+            index = 0;
+            setTimeout(displayNext,2000);
+        }
+    }
+
+    displayNext();
+}
+
+showQuotes();
+
+</script>
+
+</body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Even Number animation</h3>
+    <div id="output"></div>
+    <script>
+        let numbers=[1,2,3,4,5,6];
+        let even=numbers.filter(n=>n%2===0);
+        let doubled=even.map(n=>n*2);
+        let i=0;
+        function show(){
+            if(i<doubled.length){
+                document.getElementById("output").innerHTML+=doubled[i]+"";
+                i++;
+                setTimeout(show,1000);
+            }
+        }
+        show();
+    </script>
+</body>
+</html> -->

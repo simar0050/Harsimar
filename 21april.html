@@ -1,0 +1,81 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>JavaScript DOM-Read Content</h2>
+    <p id="demo">Hello G18ains</p>
+    <button onclick="readcontent()">Read content</button>
+    <script>
+        function readcontent() {
+            let text=document.getElementById("demo").innerHTML;
+            console.log(text);
+            alert("content is:"+text);
+        }
+    </script>
+</body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>JavaScript DOM-Read Content</h2>
+    <p id="demo">Hello</p>
+    <button onclick="changecontent()">Click me</button>
+    <script>
+        function changecontent() {
+            document.getElementById("demo").innerHTML="Hello G18 ains";
+        }
+    </script>
+</body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="btn">Click</button>
+    <script>
+        document.getElementById("btn").addEventListener("click",function(){
+            alert("Button Clicked!");
+        });
+    </script>
+</body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="form">
+        <input type="text" id="name">
+        <button type="submit">Submit</button>
+    </form>
+    <script>document.getElementById("form").addEventListener("submit",function(e){
+        let name=document.getElementById("name").value;
+
+        if(name===""){
+            e.preventDefault();
+            alert("Name cannot be empty");
+        }
+    });
+        </script>
+</body>
+</html> -->
+
